@@ -28,35 +28,49 @@ Implementions & projects working on meta-txs
 Tenzorum
 Focused on building a meta-tx service node network protocol called the TSNN
 
-Tenzorum.org
-TSNN Documentation
-Metatx + Tokensubscriptions
+#### Tenzorum 
+
+Focused on building a meta-tx service node network protocol called the TSNN
+
+- [Tenzorum.org](tenzorum.org)
+- [TSNN Documentation](https://github.com/Tenzorum/.documentation/blob/master/TSNN.md)
+
+#### Metatx + Tokensubscriptions 
+
 Building meta-tx relays and their applied use for tokensubscriptions
 
-Meta-tx relay server
-Tokensubscriptions
-Delegated Execution Subscriptions
-uPort
+- [Meta-tx relay server](https://github.com/austintgriffith/bouncer-proxy)
+- [Tokensubscriptions](https://github.com/austintgriffith/token-subscription)
+- [Delegated Execution Subscriptions](https://github.com/austintgriffith/delegated-execution-subscriptions)
+
+#### uPort
+
 Working on meta-txs for decentralised identity onboarding, user experience and key management
 
-Meta-tx relay server
-Planet Ethereum
+- [Meta-tx relay server](https://developer.uport.me/rest-apis/relay-server/)
+
+#### Planet Ethereum
+
 Building a gas execution market for meta-txs
 
-Gas relay execution market
-Gnosis Safe
+- [Gas relay execution market](https://github.com/planet-ethereum/relay-network)
+
+#### Gnosis Safe
+
 Building a multi-sig wallet that uses meta-txs for better ux.
 
-Gnosis Safe contracts
-Status
-Building gas relayers into the status desktop client
+- [Gnosis Safe contracts](https://github.com/gnosis/safe-contracts)
+
+#### Status
+
+- Building gas relayers into the status desktop client
+
 [Status Gas Relays (https://docs.google.com/presentation/d/17dsIV0wUYRK7OlCD87C9Snq8lI3WtDLWCP4W7hCZWyI/edit#slide=id.g3d77437fd3_0_0)
 
-Limechain
-https://github.com/LimeChain/IdentityProxy
-Hermes Network
-https://github.com/ethberlin-hackathon/ETHBerlin-Teambuilding/issues/35
-EthereumIdentitySDK
-https://github.com/EthWorks/EthereumIdentitySDK
-HatchCrypto unilogin
-unilogin
+#### Limechain
+
+- https://github.com/LimeChain/IdentityProxy
+
+#### Hermes Network
+
+- https://github.com/ethberlin-hackathon/ETHBerlin-Teambuilding/issues/35
