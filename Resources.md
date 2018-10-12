@@ -1,3 +1,11 @@
+## Meta-tx implementations
+
+## Relay server node implementations
+
+## Designed applications of meta-txs
+
+## Further discussions
+
 **Discussions**
 
 - https://medium.com/@kylebryant_28277/overhauling-the-web-3-0-ux-paradigm-e1015cc54025
