@@ -25,7 +25,11 @@ Meta-transactions enable users to authenticate to a server with a key pair which
 
 **What is the MetaCartel**
 
+The MetaCartel an online collective of teams and individuals that are currently working on meta-txs. It is a distributed community who have come together to discussion all things meta-txs, work on community meta-tx projects and shill the power of the meta-tx!
+
 **What is the Harbour-MVP?**
+
+
 
 **What are some other things I should know about?**
 
