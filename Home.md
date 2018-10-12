@@ -23,26 +23,26 @@ Meta-transactions enable users to authenticate to a server with a key pair which
 
 **Wallet key management:** Since meta-txs abstract out the need for gas on the key to execute onchain, they can actually also conduct meta-txs while paying for their own gas usage with their own identity contract wallet. Since users are able to generate keys on different devices and add them to their central identity contract wallet to gain access to execute meta-txs, users no longer require the exportation of their private keys through seed phrases and the behaviour of sending funds from one account to another. They will be able to access their funds from any keys that is authenticated to conduct meta-txs from their identity contract wallet.
 
-**What is the MetaCartel**
+**Other miscellaneous usecases:** Scheduled meta-txs which are conditionally executed based on time, ...
+
+**What is the MetaCartel?**
 
 The MetaCartel an online collective of teams and individuals that are currently working on meta-txs. It is a distributed community who have come together to discussion all things meta-txs, work on community meta-tx projects and shill the power of the meta-tx!
 
 **What is the Harbour-MVP?**
 
-
+The Harbour-MVP is the MetaCartel's community wide project to create a MVP for a decentralised p2p network of TRUSTED service node servers that recieves and executes meta-txs. We have come together to achieve as there is an understanding of the vulnerabilities of a single server. The first step is to standardise the implementations.
 
 **What are some other things I should know about?**
 
--> Implemenations of meta-txs
+* [Project management repository](https://github.com/Meta-tx/PM)
+* [List of meta-tx implementations](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
+* [List of meta-tx relay server designs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
+* [User experience applications of meta-txs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
+* [Further discussions around meta-txs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
 
--> Meta-tx relay server designs
+#### Communication channels
 
--> User experience applications of meta-txs
-
--> Further discussions around meta-txs
-
-TODO: Collect library of context that educates people on what we are building about -> lots of blog pots and videos out there
-
-TODO: Design rationale behind MVP, trusted parties etc.
-
-IN-PROGRESS: A list of meta-tx projects in progress working on this
+* We have a telegram chat! To get an invitation please shoot these folks a DM on twitter [Pet3rpan](https://twitter.com/pet3rpan_), [MP](https://twitter.com/MPtherealMVP) or [Austin Griffith](https://twitter.com/austingriffith)
+* [We have gitter channels for more focused technical discussions](https://gitter.im/metacartel)
+* [Github issues](https://github.com/Meta-tx/Harbour-MVP/issues)
