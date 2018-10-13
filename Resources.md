@@ -4,14 +4,17 @@
 
 ## Designed applications of meta-txs
 
+* [Overhauling the 3.0 UX Paradigm](https://medium.com/@kylebryant_28277/overhauling-the-web-3-0-ux-paradigm-e1015cc54025) By Kyle Bryant
+* [Part One: Second Layer Solutions: A journey into Meta Transactions, Counterfactual Instantiation and P2P networks](https://medium.com/limechain/part-one-second-layer-solutions-a-journey-into-meta-transactions-counterfactual-instantiation-43ddb8228795) By George Spasov
+* [Part Two: Second Layer Solutions: A journey into Meta Transactions, Counterfactual Instantiation and P2P networks](https://medium.com/limechain/part-two-second-layer-solutions-a-journey-into-meta-transactions-counterfactual-instantiation-b3758507af03) By George Spasov
+* 
+
+
 ## Further discussions
 
 **Discussions**
 
-- https://medium.com/@kylebryant_28277/overhauling-the-web-3-0-ux-paradigm-e1015cc54025
 - https://medium.com/@avsa/1dc8b17a8de7
-- https://medium.com/limechain/part-one-second-layer-solutions-a-journey-into-meta-transactions-counterfactual-instantiation-43ddb8228795
-- https://medium.com/limechain/part-two-second-layer-solutions-a-journey-into-meta-transactions-counterfactual-instantiation-b3758507af03
 - https://ethereum-magicians.org/t/eip-1077-executable-signed-message/405
 - https://medium.com/@lyricalpolymath/all-aboard-alliance-for-mass-adoption-of-the-blockchain-209bde271778
 - https://medium.com/gitcoin/technical-deep-dive-architecture-choices-for-subscriptions-on-the-blockchain-erc948-
