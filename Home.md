@@ -23,7 +23,7 @@ Meta-transactions enable users to authenticate to a server with a key pair which
 
 **Wallet key management:** Since meta-txs abstract out the need for gas on the key to execute onchain, they can actually also conduct meta-txs while paying for their own gas usage with their own identity contract wallet. Since users are able to generate keys on different devices and add them to their central identity contract wallet to gain access to execute meta-txs, users no longer require the exportation of their private keys through seed phrases and the behaviour of sending funds from one account to another. They will be able to access their funds from any keys that is authenticated to conduct meta-txs from their identity contract wallet.
 
-**Other miscellaneous usecases:** Scheduled meta-txs which are conditionally executed based on time, ...
+**Other miscellaneous usecases:** Scheduled meta-txs which are conditionally executed based on time, token subscriptions ...
 
 **What is the MetaCartel?**
 
@@ -35,10 +35,8 @@ The Harbour-MVP is the MetaCartel's community wide project to create a MVP for a
 
 **What are some other things I should know about?**
 
-* [List of meta-tx implementations](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
-* [List of meta-tx relay server designs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
-* [User experience applications of meta-txs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
-* [Further discussions around meta-txs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
+* [Meta-tx library of resources](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources)
+* [Harbour-MVP roadmap](https://github.com/Meta-tx/Harbour-MVP)
 
 #### Communication channels
 
