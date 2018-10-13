@@ -13,7 +13,11 @@
 
 ### What are meta-txs and how do they work?
 
-Meta-txs stand for meta transactions. They are transactions which are signed by the user but not called by the user. Instead the transaction is sent to a server that executes the transaction for the user. This is known as the meta-tx relay. The server that receives meta-txs and executes them on behalf of the user is known as the relay server that provides the relay service. There are different models of how users gain access to execute meta-txs.
+// This is a rough high level explaination, the implementation details aren't mentioned here.
+
+Meta-txs stand for meta transactions. They are transactions which are signed by the user but not called by the user. Instead the transaction is sent to a server that executes the transaction for the user. This is known as the meta-tx relay. The server that receives meta-txs and executes them on behalf of the user is known as the relay server that provides the relay service. There are different models of how users gain access to execute meta-txs. 
+
+![](https://i.imgur.com/vZ50sNH.png)
 
 ### What do meta-txs solve?
 
