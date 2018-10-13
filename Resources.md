@@ -26,7 +26,7 @@
 
 * [EIP 1077 Executable signed message](https://ethereum-magicians.org/t/eip-1077-executable-signed-message/405)
 * [Technical Deep Dive: Architecture Choices for Subscriptions on the Blockchain (ERC948)](https://medium.com/gitcoin/technical-deep-dive-architecture-choices-for-subscriptions-on-the-blockchain-erc948-5fae89cabc7a) By Kevin Seagraves
-[Status Gas Relays (https://docs.google.com/presentation/d/17dsIV0wUYRK7OlCD87C9Snq8lI3WtDLWCP4W7hCZWyI/edit#slide=id.g3d77437fd3_0_0)
+* [Status Gas Relays ETHBerlin Presentation](https://docs.google.com/presentation/d/17dsIV0wUYRK7OlCD87C9Snq8lI3WtDLWCP4W7hCZWyI/edit#slide=id.g3d77437fd3_0_0)
 
 **Twitter discussions**
 
