@@ -35,7 +35,6 @@ The Harbour-MVP is the MetaCartel's community wide project to create a MVP for a
 
 **What are some other things I should know about?**
 
-* [Project management repository](https://github.com/Meta-tx/PM)
 * [List of meta-tx implementations](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
 * [List of meta-tx relay server designs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
 * [User experience applications of meta-txs](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources#meta-tx-implementations)
@@ -44,5 +43,6 @@ The Harbour-MVP is the MetaCartel's community wide project to create a MVP for a
 #### Communication channels
 
 * We have a telegram chat! To get an invitation please shoot these folks a DM on twitter [Pet3rpan](https://twitter.com/pet3rpan_), [MP](https://twitter.com/MPtherealMVP) or [Austin Griffith](https://twitter.com/austingriffith)
+* * [Project management repository](https://github.com/Meta-tx/PM) We keep all project org stuff on here including community call recordings, agendas and notes
 * [We have gitter channels for more focused technical discussions](https://gitter.im/metacartel)
 * [Github issues](https://github.com/Meta-tx/Harbour-MVP/issues)
