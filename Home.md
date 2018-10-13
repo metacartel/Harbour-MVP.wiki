@@ -37,6 +37,7 @@ The Harbour-MVP is the MetaCartel's community wide project to create a MVP for a
 
 * [Meta-tx library of resources](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources)
 * [Harbour-MVP roadmap](https://github.com/Meta-tx/Harbour-MVP)
+* [Harbour-MVP Community Update 1](https://medium.com/@pet3rpan/harbour-mvp-update-1-35ddbbb9e288)
 
 #### Communication channels
 
