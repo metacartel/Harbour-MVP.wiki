@@ -5,7 +5,7 @@
 - [Gnosis Safe Implementation](https://github.com/gnosis/safe-contracts)
 - [Uni Login](https://github.com/HatchCrypto/unilogin)
 
-## Relay server node implementations
+## Relay server implementations
 
 - https://github.com/Tenzorum/service-node-relayer
 - https://github.com/status-im/snt-gas-relay
