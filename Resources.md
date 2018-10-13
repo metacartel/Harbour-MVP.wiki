@@ -17,7 +17,7 @@
 ## Designed applications of meta-txs
 
 * [All aboard alliance for mass adoption of the blockchain](https://medium.com/@lyricalpolymath/all-aboard-alliance-for-mass-adoption-of-the-blockchain-209bde271778) by Beltran Berocal
-* [Technologies driving mainstream web3 adoption](https://medium.com/@austin_48503/technologies-driving-mainstream-web3-adoption-1b9d8686ba8c)
+* [Technologies driving mainstream web3 adoption](https://medium.com/@austin_48503/technologies-driving-mainstream-web3-adoption-1b9d8686ba8c) By Austin Griffith
 * [Overhauling the 3.0 UX Paradigm](https://medium.com/@kylebryant_28277/overhauling-the-web-3-0-ux-paradigm-e1015cc54025) By Kyle Bryant
 * [Part One: Second Layer Solutions: A journey into Meta Transactions, Counterfactual Instantiation and P2P networks](https://medium.com/limechain/part-one-second-layer-solutions-a-journey-into-meta-transactions-counterfactual-instantiation-43ddb8228795) By George Spasov
 * [Part Two: Second Layer Solutions: A journey into Meta Transactions, Counterfactual Instantiation and P2P networks](https://medium.com/limechain/part-two-second-layer-solutions-a-journey-into-meta-transactions-counterfactual-instantiation-b3758507af03) By George Spasov
