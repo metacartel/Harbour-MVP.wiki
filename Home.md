@@ -37,7 +37,7 @@ The MetaCartel an online collective of teams and individuals that are currently 
 
 The Harbour-MVP is the MetaCartel's community wide project to create a MVP for a decentralised p2p network of TRUSTED service node servers that recieves and executes meta-txs. We have come together to achieve as there is an understanding of the vulnerabilities of a single server. The first step is to standardise the implementations.
 
-### What are some other things I should know about?**
+### What are some other things I should know about?
 
 * [Meta-tx library of resources](https://github.com/Meta-tx/Harbour-MVP/wiki/Resources)
 * [Harbour-MVP roadmap](https://github.com/Meta-tx/Harbour-MVP)
