@@ -29,6 +29,8 @@ Meta-transactions enable users to authenticate to a server with a key pair which
 
 **Other miscellaneous usecases:** Scheduled meta-txs which are conditionally executed based on time, token subscriptions ...
 
+An example vision of what could be enabled by meta-txs can shown here: [All-Aboard! Alliance for Mass Adoption of the Blockchain](https://medium.com/@lyricalpolymath/all-aboard-alliance-for-mass-adoption-of-the-blockchain-209bde271778)
+
 ### What is the MetaCartel?
 
 The MetaCartel an online collective of teams and individuals that are currently working on meta-txs. It is a distributed community who have come together to discussion all things meta-txs, work on community meta-tx projects and shill the power of the meta-tx!
